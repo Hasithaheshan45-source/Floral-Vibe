@@ -1,0 +1,162 @@
+/* ==========================================================================
+   FLORAL VIBE — LUXURY EVENT DECORATION STYLES
+   ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.25rem;
+}
+
+/* Glassmorphism Navigation & Accents */
+.glass-nav {
+  background: rgba(255, 253, 249, 0.84);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.glass-nav.scrolled {
+  background: rgba(255, 253, 249, 0.96);
+  box-shadow: 0 10px 30px -12px rgba(33, 28, 30, 0.12);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.glass-badge {
+  background: rgba(255, 253, 249, 0.88);
+  border: 1px solid rgba(212, 180, 117, 0.45);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Hero Soft Warm/Dark Gradient Overlay */
+.hero-overlay {
+  background: linear-gradient(
+    135deg,
+    rgba(33, 28, 30, 0.72) 0%,
+    rgba(51, 44, 46, 0.56) 45%,
+    rgba(169, 129, 55, 0.38) 100%
+  );
+}
+
+/* Interactive Card Lift & Selected Highlight */
+.event-card,
+.package-card {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.event-card:hover,
+.package-card:hover {
+  transform: translateY(-6px);
+}
+
+.event-card.selected-card,
+.package-card.selected-card {
+  border-color: #c59b4e;
+  box-shadow: 0 18px 36px -12px rgba(197, 155, 78, 0.35);
+}
+
+/* Gallery Category Tabs */
+.gallery-tab {
+  background-color: #ffffff;
+  color: #4a4245;
+  border: 1px solid rgba(212, 180, 117, 0.45);
+}
+
+.gallery-tab:hover {
+  background-color: #fcecef;
+  color: #211c1e;
+}
+
+.gallery-tab.active {
+  background: linear-gradient(135deg, #c59b4e, #a98137);
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 8px 18px -6px rgba(169, 129, 55, 0.45);
+}
+
+/* Gallery Item Filtering Animation */
+.gallery-item {
+  transition: opacity 0.25s ease, transform 0.3s ease;
+}
+
+.gallery-item.hidden-item {
+  display: none;
+}
+
+/* Pulsing Floating WhatsApp Action Button */
+.whatsapp-fab::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background-color: rgba(16, 185, 129, 0.55);
+  z-index: -1;
+  animation: whatsapp-pulse 2.2s infinite;
+}
+
+@keyframes whatsapp-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+}
+
+/* Subtle Entrance Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.7s ease-out both;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #faf6f0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4b475;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a98137;
+}
+
+/* Client Feedback Screenshots & Star Rating */
+.feedback-shot-card:hover {
+  transform: translateY(-4px);
+}
+
+.star-btn.inactive {
+  color: #e5d1a8;
+  opacity: 0.45;
+}
